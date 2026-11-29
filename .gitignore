@@ -1,0 +1,14 @@
+# Raw and intermediate data are big and can be re-downloaded with `python -m src.download`
+data/raw/
+data/interim/
+data/processed/*.duckdb
+data/processed/*.parquet
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+
+.vscode/
+.idea/

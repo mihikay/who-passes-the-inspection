@@ -1,0 +1,7 @@
+question,test,group_a,rate_a,group_b,rate_b,difference_pts,ci95_low_pts,ci95_high_pts,statistic,p_value,note,significant_bonferroni
+Are restaurants that failed last time more likely to fail again?,chi-square,"failed last time (n=9,525)",30.9,"did not fail last time (n=29,812)",22.2,8.6,7.6,9.7,292.89,1.17e-65,,True
+Do chains fail less than independent restaurants?,chi-square,"chains (n=7,160)",19.3,"independents (n=32,379)",25.5,-6.2,-7.2,-5.2,122.0,2.31e-28,,True
+Do inspections fail more in the warm months?,chi-square,"Jun-Oct (n=15,487)",26.8,"Nov-May (n=24,052)",22.8,4.0,3.1,4.9,82.47,1.07e-19,,True
+Do 311 complaints point to restaurants that fail routine inspections?,chi-square,"1+ complaints in past year (n=5,384)",22.7,"no complaints (n=34,155)",24.6,-2.0,-3.2,-0.7,9.57,1.98e-03,,True
+Does seeing pests at the last visit predict failing the next one?,chi-square,"pests seen last time (n=2,116)",33.6,"no pests seen last time (n=34,409)",24.7,8.9,6.8,11.0,83.53,6.29e-20,,True
+Do restaurants that fail have more violations at their previous visit?,Mann-Whitney U,"before a fail (n=9,560)",5.0,"before a pass (n=29,777)",4.0,1.74,,,177187268.0,8.26e-288,rate columns hold medians; difference is in mean violations,True

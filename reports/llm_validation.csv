@@ -1,0 +1,21 @@
+tagger,tag,n,positives,precision,recall,f1,f1_ci_low,f1_ci_high,kappa,accuracy,valid_json_rate,avg_seconds
+keywords,pests_observed,200,27,0.5,1.0,0.667,0.541,0.774,0.593,0.865,,
+keywords,unsafe_temperature,200,25,0.414,0.96,0.578,0.438,0.701,0.489,0.825,,
+keywords,handwashing_problem,200,45,0.507,0.822,0.627,0.519,0.73,0.483,0.78,,
+keywords,food_discarded,200,21,0.677,1.0,0.808,0.678,0.909,0.78,0.95,,
+keywords,repeat_issue,200,22,1.0,0.818,0.9,0.788,0.978,0.889,0.98,,
+qwen2.5:3b,pests_observed,200,27,1.0,0.407,0.579,0.375,0.744,0.543,0.92,1.0,13.26
+qwen2.5:3b,unsafe_temperature,200,25,0.679,0.76,0.717,0.564,0.839,0.674,0.925,1.0,13.26
+qwen2.5:3b,handwashing_problem,200,45,0.321,0.933,0.477,0.379,0.567,0.214,0.54,1.0,13.26
+qwen2.5:3b,food_discarded,200,21,0.955,1.0,0.977,0.923,1.0,0.974,0.995,1.0,13.26
+qwen2.5:3b,repeat_issue,200,22,0.408,0.909,0.563,0.417,0.693,0.485,0.845,1.0,13.26
+qwen2.5:7b,pests_observed,200,27,0.963,0.963,0.963,0.898,1.0,0.957,0.99,1.0,14.2
+qwen2.5:7b,unsafe_temperature,200,25,0.742,0.92,0.821,0.7,0.917,0.793,0.95,1.0,14.2
+qwen2.5:7b,handwashing_problem,200,45,0.652,0.667,0.659,0.538,0.761,0.559,0.845,1.0,14.2
+qwen2.5:7b,food_discarded,200,21,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.2
+qwen2.5:7b,repeat_issue,200,22,1.0,0.818,0.9,0.786,0.979,0.889,0.98,1.0,14.2
+distilled (TF-IDF + logistic),pests_observed,200,27,1.0,0.704,0.826,0.686,0.927,0.804,0.96,,
+distilled (TF-IDF + logistic),unsafe_temperature,200,25,1.0,0.76,0.864,0.732,0.957,0.847,0.97,,
+distilled (TF-IDF + logistic),handwashing_problem,200,45,0.619,0.578,0.598,0.453,0.711,0.486,0.825,,
+distilled (TF-IDF + logistic),food_discarded,200,21,0.905,0.905,0.905,0.8,0.979,0.894,0.98,,
+distilled (TF-IDF + logistic),repeat_issue,200,22,1.0,0.591,0.743,0.56,0.882,0.72,0.955,,

@@ -1,0 +1,132 @@
+{
+  "repeat_offenders": {
+    "restaurants_5plus": 2306,
+    "fail_rate_5plus": 0.212,
+    "never_failed_actual": 746,
+    "never_failed_chance": 628.4,
+    "never_failed_chance_95": [
+      585,
+      670
+    ],
+    "failed_4plus_actual": 83,
+    "failed_4plus_chance": 37.2,
+    "failed_4plus_chance_95": [
+      26,
+      50
+    ],
+    "share_of_fails_from_4plus": 0.128,
+    "same_restaurant_correlation": 0.083
+  },
+  "place_vs_restaurant": {
+    "zips_compared": 54,
+    "zip_corr_chain_vs_indep": 0.766,
+    "brand_fe_slope": 0.648,
+    "brand_fe_ci95": [
+      0.463,
+      0.833
+    ],
+    "brand_fe_p": 5.941017840586758e-12,
+    "chain_inspections": 4594,
+    "brands": 79,
+    "chain_fail_rate_by_zip_group": {
+      "low": 0.125,
+      "middle": 0.167,
+      "high": 0.219
+    },
+    "subway_fail_rate_by_zip_group": {
+      "low": 0.106,
+      "middle": 0.153,
+      "high": 0.191
+    },
+    "subway_n_by_zip_group": {
+      "low": 236,
+      "middle": 372,
+      "high": 404
+    }
+  },
+  "after_a_fail": {
+    "routine_fails": 9434,
+    "followup_within_30d": 0.972,
+    "next_visit_passed": 0.877,
+    "pests_cited": 4526,
+    "pests_again_next_routine": 0.26,
+    "pests_next_routine_if_not_cited": 0.142,
+    "median_days_to_next_routine_after_pests": 382
+  },
+  "schedule_scenario": {
+    "test_visits": 9840,
+    "low_risk_visits": 1968,
+    "low_risk_visits_per_year": 1039,
+    "low_risk_fail_rate": 0.093,
+    "overall_fail_rate": 0.231,
+    "share_of_fails_in_low_risk": 0.081,
+    "pest_cited_last_time_visits": 1675,
+    "pest_cited_last_time_fail_rate": 0.316
+  },
+  "grading_consistency": {
+    "inspections": 39439,
+    "zips": 57,
+    "violation_types_controlled": 49,
+    "lr_stat": 223.0,
+    "df": 56,
+    "p_value": 8.75185640716708e-22,
+    "odds_ratio_90th_vs_10th_zip": 1.97,
+    "avg_fail_chance_if_graded_like_10th_pct_zip": 0.217,
+    "avg_fail_chance_if_graded_like_90th_pct_zip": 0.271
+  },
+  "complaints_followup": {
+    "complaints_at_restaurant_addresses": 14019,
+    "followed_by_complaint_inspection_60d": 0.668,
+    "complaint_inspection_fail_rate": 0.327,
+    "complaint_inspections": 12102
+  },
+  "where_the_model_sends_inspectors": {
+    "share_of_visits": {
+      "middle": 0.348,
+      "high": 0.339,
+      "low": 0.313
+    },
+    "share_of_fails": {
+      "high": 0.379,
+      "middle": 0.349,
+      "low": 0.272
+    },
+    "with_area": {
+      "share_of_top20_visits": {
+        "high": 0.565,
+        "middle": 0.27,
+        "low": 0.165
+      },
+      "fail_rate_of_flagged": {
+        "high": 0.382,
+        "low": 0.464,
+        "middle": 0.36
+      },
+      "fails_found_top20": 0.337
+    },
+    "without_area": {
+      "share_of_top20_visits": {
+        "high": 0.512,
+        "middle": 0.306,
+        "low": 0.182
+      },
+      "fail_rate_of_flagged": {
+        "high": 0.376,
+        "low": 0.358,
+        "middle": 0.361
+      },
+      "fails_found_top20": 0.318
+    }
+  },
+  "chain_leakage_check": {
+    "rows_where_flag_changes": 0.014,
+    "original": {
+      "auc": 0.67,
+      "fails_found_top20": 0.336
+    },
+    "prior_only": {
+      "auc": 0.67,
+      "fails_found_top20": 0.334
+    }
+  }
+}

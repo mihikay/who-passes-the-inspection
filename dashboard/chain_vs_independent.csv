@@ -1,0 +1,3 @@
+type,inspections,fail_rate_pct
+independent,32394,25.5
+chain (5+ locations),7163,19.3
